@@ -1,3 +1,5 @@
+- Fix drag & drop that switches items instead of inserting
+
 - uvx distribution -> uvx zv anywhere
     - Migrate to nanobind -> stableABI after Python 3.12+ (still need wheels for Python 3.10/3.11)
     - CI to build the wheels when making a new release
